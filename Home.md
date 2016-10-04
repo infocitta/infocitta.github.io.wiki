@@ -20,7 +20,7 @@ Grazie al questo progetto sono stato contattato dal gruppo che in questo momento
 
 Ho seguito Maurizio su uno dei suoi corsi e su come poter usare GitHub per la pubblicazioni di dati e di siti web.
 
-Ora approfondendo la conoscenza di GitHub, files JSON, Javascript e AngularJS il sito di Infocittà è interamente sulla piattaforma opensource con gli archivi in piccoli file Json chiamate entità. Con una struttura interna che permette di serializzare qualsiasi informazione.
+Ora approfondendo la conoscenza di **GitHub**, files **JSON**, Javascript e **AngularJS** il sito di Infocittà è interamente sulla piattaforma opensource con gli archivi in piccoli file Json chiamate entità. Con una struttura interna che permette di serializzare qualsiasi informazione.
 
 Ogni entità più essere associata a più città e più categorie. Contenere numeri telefonici, email , siti, più indirizzi, calendario con eventi con date fisse o ricorrenti per settimana completi di ora di inizio e fine.
 
